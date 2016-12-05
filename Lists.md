@@ -71,7 +71,7 @@ print(min(numbers), max(numbers), sum(numbers))
    1, 7, 29
 
 # List Comprehensions
-A bit more practice is required to write code using list comprehensions, which is basically a way to simplify several lines of code in one by combining the for loop,creation of new elements, and append of the new items.  
+A bit more practice is required to write code using list comprehensions, which is basically a way to simplify several lines of code in one by combining the for loop, creation of new elements, and append of the new items.  
  
 doubled_numbers = [value*2 for value in range(1,8)]   
 print(doubled_numbers)   
