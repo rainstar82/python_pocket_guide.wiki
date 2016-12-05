@@ -1,4 +1,5 @@
 Note: Code examples are here: [Lists](https://github.com/rainstar82/python_pocket_guide/blob/master/lists)
+Note: Code indents are shown as ... for single indent.
 
 # Lists:
 I love lists because I can just collect stuff I like that in the order that is important for me. I can also easily add to the list, 
@@ -59,13 +60,19 @@ So for example colours = ["red", "yellow", "green", "blue"] will become colours.
 Reversing the reverse, will change the list back.
 
 # Numeric Lists
-Numeric lists have further fun things going about them. For example we can create one by using the **range ** function.
-
-_numbers=[]_
-_for value in range(1,8):_
-   _numbers = numbers.append_
-_print(numbers)_
+Numeric lists have further fun things going about them. For example we can create one by using the **range ** function. 
+for value in range(1,8):    
+... numbers = numbers.append(value)   
+print(numbers)   
 [1,2,3,4,5,6,7]
 
-This code is rather long, 
+# Maths on numeric lists
+print(min(numbers), max(numbers), sum(numbers))   
+   1, 7, 29
 
+# List Comprehensions
+A bit more practice is required to write code using list comprehensions, which is basically a way to simply several lines of code in one by combining the for loop,creation of new elements, and append of the new items.  
+ 
+doubled_numbers = [value*2 for value in range(1,8)]   
+print(doubled_numbers)   
+[2,4,6,8,10,12,14]   
