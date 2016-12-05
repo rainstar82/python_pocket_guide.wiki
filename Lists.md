@@ -77,3 +77,7 @@ doubled_numbers = [value*2 for value in range(1,8)]
 print(doubled_numbers)   
 [2,4,6,8,10,12,14]   
  
+
+# Tuples
+Tuples simply are lists that their items cannot be amended. To create one would do the same as done for a list, however use brackets instead of square brackets. 
+ 
