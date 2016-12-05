@@ -1,4 +1,4 @@
-Note: Code examples are here: [Lists](https://github.com/rainstar82/python_pocket_guide/blob/master/lists)
+Note: Code examples are here: [Lists](https://github.com/rainstar82/python_pocket_guide/blob/master/lists)    
 Note: Code indents are shown as ... for single indent.
 
 # Lists
