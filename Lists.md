@@ -1,4 +1,4 @@
-Note: Code examples are here: [Lists] 
+Note: Code examples are here: [Lists](https://github.com/rainstar82/python_pocket_guide/blob/master/lists)
 
 # Lists:
 I love lists because I can just collect stuff I like that in the order that is important for me. I can also easily add to the list, 
