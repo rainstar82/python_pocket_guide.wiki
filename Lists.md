@@ -46,13 +46,13 @@ However, there is a method that make it possible to remove an item in the list a
 After apply colours.pop(), colours = ["black", "red", "yellow", "orange"] and print(last_colour) will print 'purple'. 
 To pop an item from a certain index position, we can use the index of that position, for example, first_colour = colours.pop(0)will pop the first item. colours = ["red", "yellow", "orange"] and print(first_colour) will print 'black'.  
 
-# Sorting items in the list temporarily:
+# Sorting items in the list temporarily
 To sort the items in a list temporarily and only for display purpose, we can use the sorted() method, so for
-colours = ["red", "yellow", "orange"], sorted_colours = colours.sorted() will be ["orange", "red", "yellow"], but colours will stayvas it is. We can also use sorted_colours_reversed = colours.sorted(reversed = True) to get ["yellow", "red", "orange"]. 
+colours = ["red", "yellow", "orange"], sorted_colours = colours.sorted() will be ["orange", "red", "yellow"], but colours will stay as it is. We can also use sorted_colours_reversed = colours.sorted(reversed = True) to get ["yellow", "red", "orange"]. 
 
 # Sorting items in the list permanently
 To sort the items in a list permanently, we can use sort() method. For example colours.sort() will give  
-colours = ["orange", "red", "yellow"]. Or we can alternatively, sort in reverse order by using colours.sort(reverse=True) will givevcolours = ["yellow", "red", "orange"]. 
+colours = ["orange", "red", "yellow"]. Or we can alternatively, sort in reverse order by using colours.sort(reverse=True) will give colours = ["yellow", "red", "orange"]. 
  
 # Reversing the items in the list
 And if we want to reverse the appearance of the items in the list, we can use colour.reverse() method. 
