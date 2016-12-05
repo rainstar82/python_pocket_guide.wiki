@@ -57,3 +57,15 @@ colours = ["yellow", "red", "orange"].
 And if we want to reverse the appearance of the items in the list, we can use colour.reverse() method. 
 So for example colours = ["red", "yellow", "green", "blue"] will become colours.reverse() = ["blue", "green", "yellow", "red"]. 
 Reversing the reverse, will change the list back.
+
+# Numeric Lists
+Numeric lists have further fun things going about them. For example we can create one by using the **range ** function.
+
+_numbers=[]_
+_for value in range(1,8):_
+   _numbers = numbers.append_
+_print(numbers)_
+[1,2,3,4,5,6,7]
+
+This code is rather long, 
+
