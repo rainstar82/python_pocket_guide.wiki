@@ -12,12 +12,12 @@ Each item in my list has a position, remembering that in the list order is impor
 So colours[0] returns 'red'. However to get my last item easily, I can use index -1. So colours[-1] returns "blue". 
 And this can go one, such as colours[-2] returns 'green' and so on.
 
-# Retrieve partial items from the list
-colours[0:2] >>> ["red", "yellow", "green"]
-colours[:2] >>> ["red", "yellow", "green"]
-colours[1:] >>> ["yellow", "green", "blue"]
-colours[:-2] >>> ["red", "yellow", "green"]
-colours[-3:] >>> ["yellow", "green", "blue"]
+# Retrieve partial items from the list    
+colours[0:2] >>> ["red", "yellow", "green"]    
+colours[:2] >>> ["red", "yellow", "green"]    
+colours[1:] >>> ["yellow", "green", "blue"]    
+colours[:-2] >>> ["red", "yellow", "green"]    
+colours[-3:] >>> ["yellow", "green", "blue"]    
 
 # Create a copy of a list
 colours[:] will make a copy of the whole list.
