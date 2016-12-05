@@ -1,3 +1,5 @@
+Note: Code examples are here: [Lists] 
+
 # Lists:
 I love lists because I can just collect stuff I like that in the order that is important for me. I can also easily add to the list, 
 replace items and sort them. Lists can start from nothing and grow, which is good to collect bunch of things if order they are collected is 
