@@ -7,7 +7,7 @@ colours =["black", "red", "white", "yellow"]
 for colour in colours:    
 ---if colour == "black":   
 ------print(colour)   
----else:
+---else:    
 ------print(colour.upper() + "is beautiful")     
 
  
